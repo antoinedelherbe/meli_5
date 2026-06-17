@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MELI360 | Escala tus ventas en Mercado Libre</title>
+    <style>
+        /* Paleta de Colores MELI360 */
+        :root {
+            --azul-oscuro: #0a192f;
+            --azul-secundario: #172a45;
+            --amarillo-meli: #f1c40f;
+            --blanco-texto: #f8f9fa;
+            --gris-texto: #a8b2d1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--azul-oscuro);
+            color: var(--blanco-texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--azul-secundario);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--azul-oscuro);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--blanco-texto);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--amarillo-meli);
+            margin-left: 2px;
+        }
+
+        /* Sección Hero */
+        .hero {
+            padding: 100px 20px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: var(--blanco-texto);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: var(--gris-texto);
+            margin-bottom: 40px;
+        }
+
+        .btn-cta {
+            background-color: var(--amarillo-meli);
+            color: var(--azul-oscuro);
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-cta:hover {
+            background-color: #f39c12;
+        }
+
+        /* Sección de Segmentación (Los Dos Caminos) */
+        .caminos {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 60px 20px;
+            background-color: var(--azul-secundario);
+        }
+
+        .card {
+            background-color: var(--azul-oscuro);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 30px;
+            width: 40%;
+            min-width: 300px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .card h2 {
+            color: var(--amarillo-meli);
+            font-size: 24px;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+            color: var(--gris-texto);
+        }
+
+        .card ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--amarillo-meli);
+        }
+
+        /* Sección Formulario / Diagnóstico */
+        .diagnostico {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .diagnostico h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .form-grupo {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .form-grupo label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--gris-texto);
+        }
+
+        .form-grupo input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--azul-secundario);
+            background-color: var(--azul-secundario);
+            color: white;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .btn-enviar {
+            background-color: var(--amarillo-meli);
+            color: var(--azul-oscuro);
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .btn-enviar:hover {
+            background-color: #f39c12;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--gris-texto);
+            font-size: 14px;
+            border-top: 1px solid var(--azul-secundario);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MELI360<span>⟳</span></div>
+    </header>
+
+    <section class="hero">
+        <h1>Escala tus ventas en Mercado Libre al siguiente nivel</h1>
+        <p>Ayudamos a empresas estancadas a desbloquear su facturación y guiamos paso a paso a nuevos vendedores para dominar el marketplace líder de LATAM.</p>
+        <a href="#contacto" class="btn-cta">Solicitar Mi Diagnóstico Gratis</a>
+    </section>
+
+    <section class="caminos">
+        <div class="card">
+            <h2>¿Tu cuenta está estancada?</h2>
+            <p>Para empresas que ya venden pero no logran crecer:</p>
+            <ul>
+                <li>Auditoría avanzada de reputación y penalizaciones.</li>
+                <li>Optimización de conversión y posicionamiento orgánico.</li>
+                <li>Estrategias avanzadas en Mercado Ads (Publicidad).</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>¿Quieres empezar desde cero?</h2>
+            <p>Para empresas nuevas que ingresan al ecosistema:</p>
+            <ul>
+                <li>Acompañamiento y configuración inicial sin errores.</li>
+                <li>Estrategia de carga masiva eficiente de catálogos.</li>
+                <li>Logística optimizada (Mercado Envíos / Full).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contacto" class="diagnostico">
+        <h2>Obtén un Diagnóstico 360° Gratuito</h2>
+        <p>Analizaremos tu situación actual o viabilidad de catálogo sin costo.</p>
+        
+        <form action="#" method="POST">
+            <div class="form-grupo">
+                <label for="nombre">Nombre Completo / Empresa</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+            </div>
+            <div class="form-grupo">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" required placeholder="ejemplo@meli360.cl">
+            </div>
+            <div class="form-grupo">
+                <label for="whatsapp">WhatsApp (con código de país)</label>
+                <input type="text" id="whatsapp" name="whatsapp" required placeholder="Ej. +56912345678">
+            </div>
+            <div class="form-grupo">
+                <label for="tienda">Link de tu tienda actual (Opcional)</label>
+                <input type="url" id="tienda" name="tienda" placeholder="https://www.mercadolibre.cl/pagina...">
+            </div>
+            <button type="submit" class="btn-enviar">Agendar Mi Diagnóstico Express</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 MELI360 Coaching & Asesoría LATAM. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
